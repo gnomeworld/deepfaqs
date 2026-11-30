@@ -250,7 +250,7 @@ window.DEEPFAQS_DATA = {
       "id": "skills-1",
       "category": "skills",
       "question": "What are skills?",
-      "answer": "Players receive one skill point each time they level up. Skill points can be invested in five skills: Luck, Strength, Agility, Perception, and Charisma. How you distribute them depends on your play style and whether you play casually or competitively.",
+      "answer": "Players receive one skill point each time they level up. Skill points can be invested in five skills: Luck, Strength, Agility, Perception, and Charisma. How you distribute them depends on your play style and whether you play casually or competitively. Note: L = Luck, S = Strength, C = Charisma, P = Perception, A = Agility.",
       "links": [
         {
           "label": "CotD Wiki — Skills",
@@ -258,7 +258,11 @@ window.DEEPFAQS_DATA = {
         }
       ],
       "published": true,
-      "scope": "general"
+      "scope": "general",
+      "paragraphs": [
+        "Players receive one skill point each time they level up. Skill points can be invested in five skills: Luck, Strength, Agility, Perception, and Charisma. How you distribute them depends on your play style and whether you play casually or competitively.",
+        "Note: L = Luck, S = Strength, C = Charisma, P = Perception, A = Agility."
+      ]
     },
     {
       "id": "skills-2",
@@ -1457,14 +1461,15 @@ window.DEEPFAQS_DATA = {
       "id": "economy-1",
       "category": "economy",
       "question": "How do I farm coins/gold?",
-      "answer": "Some good ways to farm gold through fishing are: Wooden rod: Catch common fish in Paradise Island and Great Lakes. Fiberglass rod + clover: Catch White Tuna in Paradise Island, and Lake Sturgeon and Lake Trout in Great Lakes. Carbon rod + clover: Target Blue and Striped Marlin in Costa Rica. Build the Aquarium because it generates passive income. Open slots in your bag as soon as possible. Do daily and seasonal tasks as much as possible. Optional: use the C2 perk to earn a sales bonus and the A3 perk to get extended rod life.",
+      "answer": "Some good ways to farm gold through fishing are: Wooden rod: Catch common fish in Paradise Island and Great Lakes. Fiberglass rod + clover: Catch White Tuna in Paradise Island, and Lake Sturgeon and Lake Trout in Great Lakes. Carbon rod + clover: Target Blue and Striped Marlin in Costa Rica. Build the Aquarium because it generates passive income. Open slots in your bag as soon as possible. Do daily and seasonal tasks as much as possible. Optional: use the Trader of the Year perk (C2) to earn a sales bonus and the Durability perk (A3) to extend rod life. Note: C = Charisma, A = Agility.",
       "links": [],
       "published": true,
       "scope": "general",
       "paragraphs": [
         "Some good ways to farm gold through fishing are:",
         "Build the Aquarium because it generates passive income. Open slots in your bag as soon as possible. Do daily and seasonal tasks as much as possible.",
-        "Optional: use the C2 perk to earn a sales bonus and the A3 perk to get extended rod life."
+        "Optional: use the Trader of the Year perk (C2) to earn a sales bonus and the Durability perk (A3) to extend rod life.",
+        "Note: C = Charisma, A = Agility."
       ],
       "bullets": [
         "Wooden rod: Catch common fish in Paradise Island and Great Lakes.",
@@ -2692,7 +2697,14 @@ window.DEEPFAQS_DATA = {
             "500"
           ]
         ]
-      }
+      },
+      "searchAliases": [
+        "fish inventory price",
+        "fish inventory cost",
+        "fish slot price",
+        "fish slot cost",
+        "fish inventory upgrade cost"
+      ]
     },
     {
       "links": [],
@@ -2701,10 +2713,11 @@ window.DEEPFAQS_DATA = {
       "id": "vip-bermuda-riddle-1",
       "category": "vip",
       "question": "What is the Bermuda Triangle riddle?",
-      "answer": "This is a riddle found on the fourth VIP map, Bermuda Triangle. It is also known as the Octopus Riddle. The reward for solving it is a diver suit, which is also needed to access the underwater secret cave in Paradise Island.",
+      "answer": "This is a riddle found on the fourth VIP map, Bermuda Triangle. It is also known as the Octopus Riddle. The reward for solving it is a diver suit, which is also needed to access the underwater secret cave in Paradise Island. Completing your discoveries in Bermuda Triangle does not require solving the riddle.",
       "paragraphs": [
         "This is a riddle found on the fourth VIP map, Bermuda Triangle. It is also known as the Octopus Riddle.",
-        "The reward for solving it is a diver suit, which is also needed to access the underwater secret cave in Paradise Island."
+        "The reward for solving it is a diver suit, which is also needed to access the underwater secret cave in Paradise Island.",
+        "Completing your discoveries in Bermuda Triangle does not require solving the riddle."
       ]
     },
     {
@@ -2719,7 +2732,11 @@ window.DEEPFAQS_DATA = {
       "id": "vip-bermuda-riddle-2",
       "category": "vip",
       "question": "How do I solve the Bermuda Triangle riddle?",
-      "answer": "Bermuda Triangle, the fourth VIP map, contains a riddle involving an octopus."
+      "answer": "Bermuda Triangle, the fourth VIP map, contains a riddle involving an octopus. Completing your discoveries in Bermuda Triangle does not require solving the riddle.",
+      "paragraphs": [
+        "Bermuda Triangle, the fourth VIP map, contains a riddle involving an octopus.",
+        "Completing your discoveries in Bermuda Triangle does not require solving the riddle."
+      ]
     },
     {
       "links": [],
@@ -2728,7 +2745,11 @@ window.DEEPFAQS_DATA = {
       "id": "vip-bermuda-riddle-3",
       "category": "vip",
       "question": "What is the reward for solving the Bermuda Triangle riddle?",
-      "answer": "The direct reward is a diving suit. The indirect reward is access to the secret cave on Paradise Island, which only unlocks after you acquire the diving suit."
+      "answer": "The direct reward is a diving suit. The indirect reward is access to the secret cave on Paradise Island, which only unlocks after you acquire the diving suit. Completing your discoveries in Bermuda Triangle does not require solving the riddle.",
+      "paragraphs": [
+        "The direct reward is a diving suit. The indirect reward is access to the secret cave on Paradise Island, which only unlocks after you acquire the diving suit.",
+        "Completing your discoveries in Bermuda Triangle does not require solving the riddle."
+      ]
     },
     {
       "links": [],
@@ -2986,11 +3007,15 @@ window.DEEPFAQS_DATA = {
       "id": "v139-fish-price",
       "category": "economy",
       "question": "What influences the price of a fish?",
-      "answer": "A fish's weight affects its selling price when comparing fish of the same species. Prices also vary between species and rarity levels. Fish sale prices are also influenced by Charisma points. The Trader of the Year perk (C2) increases the selling price by 20% for everything sold from regular inventory slots.",
+      "answer": "A fish's weight affects its selling price when comparing fish of the same species. Prices also vary between species and rarity levels. Fish sale prices are also influenced by Charisma points. The Trader of the Year perk (C2) increases the selling price by 20% for everything sold from regular inventory slots. Note: C = Charisma.",
       "published": true,
       "scope": "general",
       "secondaryCategories": [
         "fish-fishing"
+      ],
+      "paragraphs": [
+        "A fish's weight affects its selling price when comparing fish of the same species. Prices also vary between species and rarity levels. Fish sale prices are also influenced by Charisma points. The Trader of the Year perk (C2) increases the selling price by 20% for everything sold from regular inventory slots.",
+        "Note: C = Charisma."
       ]
     },
     {
@@ -3035,17 +3060,25 @@ window.DEEPFAQS_DATA = {
       "id": "v139-viptransfer",
       "category": "skills",
       "question": "What does the VIP Transfer perk do?",
-      "answer": "VIP Transfer unlocks with Charisma 1 (C1). When equipped, it lets you return directly to Marina (Home Island) without first traveling to a helipad.",
+      "answer": "VIP Transfer unlocks with Charisma 1 (C1). When equipped, it lets you return directly to Marina (Home Island) without first traveling to a helipad. Note: C = Charisma.",
       "published": true,
-      "scope": "general"
+      "scope": "general",
+      "paragraphs": [
+        "VIP Transfer unlocks with Charisma 1 (C1). When equipped, it lets you return directly to Marina (Home Island) without first traveling to a helipad.",
+        "Note: C = Charisma."
+      ]
     },
     {
       "id": "v139-vipreturn",
       "category": "skills",
       "question": "How do I return directly to Marina without using a helipad?",
-      "answer": "Equip the VIP Transfer perk, which requires Charisma 1 (C1). This gives you a Return to Marina option.",
+      "answer": "Equip the VIP Transfer perk, which requires Charisma 1 (C1). This gives you a Return to Marina option. Note: C = Charisma.",
       "published": true,
-      "scope": "general"
+      "scope": "general",
+      "paragraphs": [
+        "Equip the VIP Transfer perk, which requires Charisma 1 (C1). This gives you a Return to Marina option.",
+        "Note: C = Charisma."
+      ]
     },
     {
       "id": "v139-durable",
@@ -4224,7 +4257,7 @@ window.DEEPFAQS_DATA = {
       "id": "v166-eye-rarity",
       "category": "skills",
       "question": "What does Eye of Rarity Perk (P6) do?",
-      "answer": "When Eye of Rarity (P6) is equipped, all rare and epic fish shadows show with fins, making them easy to distinguish from common fish in the same spot.",
+      "answer": "When Eye of Rarity (P6) is equipped, all rare and epic fish shadows show with fins, making them easy to distinguish from common fish in the same spot. Note: P = Perception.",
       "published": true,
       "scope": "general",
       "links": [
@@ -4232,6 +4265,10 @@ window.DEEPFAQS_DATA = {
           "label": "Discord — Eye of Rarity (P6)",
           "url": "https://discord.com/channels/1038075942460993606/1038096510660911184/1508650195444039840"
         }
+      ],
+      "paragraphs": [
+        "When Eye of Rarity (P6) is equipped, all rare and epic fish shadows show with fins, making them easy to distinguish from common fish in the same spot.",
+        "Note: P = Perception."
       ]
     },
     {
@@ -5038,6 +5075,53 @@ window.DEEPFAQS_DATA = {
       "links": [],
       "published": true,
       "scope": "general"
+    },
+    {
+      "id": "v044-vip-npcs",
+      "category": "vip",
+      "secondaryCategories": [
+        "npcs",
+        "quests"
+      ],
+      "question": "Does every VIP map have NPCs and missions?",
+      "answer": "No. Chemical Plant is the only VIP map with an NPC, Dr. Ozon. He gives you a series of missions to unlock the different zones, followed by missions related to the monster. None of the other VIP maps have NPCs or missions. However, Bermuda Triangle does have a riddle to solve. Completing your discoveries in Bermuda Triangle does not require solving the riddle.",
+      "paragraphs": [
+        "No. Chemical Plant is the only VIP map with an NPC, Dr. Ozon. He gives you a series of missions to unlock the different zones, followed by missions related to the monster.",
+        "None of the other VIP maps have NPCs or missions. However, Bermuda Triangle does have a riddle to solve. Completing your discoveries in Bermuda Triangle does not require solving the riddle."
+      ],
+      "searchAliases": [
+        "vip npc",
+        "vip missions",
+        "vip quests",
+        "Dr. Ozon",
+        "chemical plant missions"
+      ],
+      "links": [],
+      "published": true,
+      "scope": "general"
+    },
+    {
+      "id": "v044-bestiary-gold-rings",
+      "category": "xp",
+      "secondaryCategories": [
+        "maps"
+      ],
+      "question": "What do the gold rings around the maps in the Bestiary mean?",
+      "answer": "A gold ring around a map indicates that you have discovered all the fish, creatures, trash, and monsters (where applicable) in that location.",
+      "paragraphs": [
+        "A gold ring around a map indicates that you have discovered all the fish, creatures, trash, and monsters (where applicable) in that location."
+      ],
+      "searchAliases": [
+        "gold ring",
+        "gold rings",
+        "gold circle",
+        "bestiary completion",
+        "map completion",
+        "discoveries"
+      ],
+      "links": [],
+      "published": true,
+      "scope": "general"
     }
   ],
   "resources": [
@@ -5255,7 +5339,8 @@ window.DEEPFAQS_DATA = {
       "v158-10",
       "v158-12",
       "v190-cosmos-map",
-      "v038-landmark-restoration"
+      "v038-landmark-restoration",
+      "v044-bestiary-gold-rings"
     ],
     "buildings": [
       "buildings-8",
@@ -5308,7 +5393,8 @@ window.DEEPFAQS_DATA = {
       "npcs-12",
       "npcs-13",
       "v143-09",
-      "v181-useful-npc-tasks"
+      "v181-useful-npc-tasks",
+      "v044-vip-npcs"
     ],
     "quests": [
       "quests-1",
@@ -5321,7 +5407,8 @@ window.DEEPFAQS_DATA = {
       "quests-6",
       "v036-quest-100",
       "v036-quest-200",
-      "v038-landmark-restoration"
+      "v038-landmark-restoration",
+      "v044-vip-npcs"
     ],
     "lures": [
       "v034-lure-function",
@@ -5397,6 +5484,7 @@ window.DEEPFAQS_DATA = {
       "quests-5",
       "xp-progression-13",
       "xp-progression-10",
+      "v044-bestiary-gold-rings",
       "xp-progression-8",
       "xp-progression-9",
       "xp-progression-11",
@@ -5473,7 +5561,8 @@ window.DEEPFAQS_DATA = {
       "vip-bermuda-riddle-1",
       "vip-bermuda-riddle-2",
       "vip-bermuda-riddle-3",
-      "v192-chemical-plant-quest-items"
+      "v192-chemical-plant-quest-items",
+      "v044-vip-npcs"
     ],
     "clans": [
       "clans-1",

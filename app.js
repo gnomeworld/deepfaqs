@@ -224,6 +224,11 @@ function search(rawQuery){
    const i=scored.findIndex(x=>x.f.id==="buildings-19");
    if(i>1){const [income]=scored.splice(i,1);scored.splice(1,0,income);}
  }
+ // Exact inventory-price phrases prioritize the gem-based fish slot FAQ.
+ if(/^fish\s+(?:inventory(?:\s+upgrade)?|slot)\s+(?:price|cost)$/i.test(raw)){
+   const i=scored.findIndex(x=>x.f.id==="fish-fishing-20");
+   if(i>0)scored.unshift(scored.splice(i,1)[0]);
+ }
  const matches=scored.map(x=>x.f);
  $("#resultCount").textContent=matches.length ? `${matches.length} result${matches.length===1?"":"s"} matching “${raw}”` : `No results matching “${raw}”`;
  // Reset pagination whenever the query changes. Keep previously shown FAQs
