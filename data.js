@@ -964,7 +964,7 @@ window.DEEPFAQS_DATA = {
       "id": "fish-fishing-11",
       "category": "fish-fishing",
       "question": "What is the sparkle/bubble method of catching fish?",
-      "answer": "While sailing around, you may occasionally spot random shimmers or sparkles in the water, with or without bubbles. Casting directly into one offers a chance to catch a random rare or epic fish, but such a catch is not guaranteed.\n\nNote: Sparkles and bubbles do not appear in Marina.",
+      "answer": "While sailing around, you may occasionally spot random shimmers or sparkles in the water, with or without bubbles. Casting directly into one offers a chance to catch a random rare or epic fish, but such a catch is not guaranteed.\n\nNote: Sparkles and bubbles do not appear in Marina or on any of the VIP maps.",
       "links": [],
       "published": true,
       "scope": "general",
@@ -978,7 +978,12 @@ window.DEEPFAQS_DATA = {
         "sparkle method",
         "bubble method",
         "shimmers in the water"
-      ]
+      ],
+      "paragraphs": [
+        "While sailing around, you may occasionally spot random shimmers or sparkles in the water, with or without bubbles. Casting directly into one offers a chance to catch a random rare or epic fish, but such a catch is not guaranteed.",
+        "Note: Sparkles and bubbles do not appear in Marina or on any of the VIP maps."
+      ],
+      "boldNotePrefix": true
     },
     {
       "id": "fish-fishing-12",
@@ -4006,7 +4011,7 @@ window.DEEPFAQS_DATA = {
       "id": "v045-clan-invite-only",
       "category": "clans",
       "question": "What is the Invite Only mode for clans?",
-      "answer": "Clans can be kept open or closed using the “Invite Only” setting. This setting is turned off by default and can be toggled on or off by the clan leader or any co-leader. When Invite Only mode is enabled, a PIN is assigned to the clan. Only the leader and co-leaders can view the PIN. Players must enter the correct PIN to join the clan. The PIN changes every time the Invite Only setting is toggled on or off.",
+      "answer": "Clans can be kept open or closed using the “Invite Only” setting. This setting is turned off by default and can be toggled on or off by the clan leader or any co-leader. When Invite Only mode is enabled: A PIN is assigned to the clan. Only the leader and co-leaders can view the PIN. Players must enter the correct PIN to join the clan. The PIN changes every time the Invite Only setting is toggled on or off.",
       "links": [],
       "published": true,
       "scope": "general",
@@ -4018,7 +4023,19 @@ window.DEEPFAQS_DATA = {
         "clan password",
         "join clan",
         "clan invite"
-      ]
+      ],
+      "paragraphs": [
+        "Clans can be kept open or closed using the “Invite Only” setting. This setting is turned off by default and can be toggled on or off by the clan leader or any co-leader.",
+        "When Invite Only mode is enabled:",
+        "The PIN changes every time the Invite Only setting is toggled on or off."
+      ],
+      "bullets": [
+        "A PIN is assigned to the clan.",
+        "Only the leader and co-leaders can view the PIN.",
+        "Players must enter the correct PIN to join the clan."
+      ],
+      "bulletsAfterFirstParagraph": true,
+      "bulletsAfterParagraphIndex": 1
     },
     {
       "id": "v158-02",
@@ -4556,6 +4573,29 @@ window.DEEPFAQS_DATA = {
       "links": [],
       "published": true,
       "scope": "general"
+    },
+    {
+      "id": "v047-water-currents",
+      "category": "maps",
+      "question": "What are water currents and how do I use them?",
+      "answer": "Water currents appear as trails on the surface of the water. You can use them to travel faster by sailing along a current in the same direction as its flow.\n\nNote: Water currents do not appear in Marina or on any of the VIP maps.",
+      "links": [],
+      "published": true,
+      "scope": "general",
+      "paragraphs": [
+        "Water currents appear as trails on the surface of the water. You can use them to travel faster by sailing along a current in the same direction as its flow.",
+        "Note: Water currents do not appear in Marina or on any of the VIP maps."
+      ],
+      "boldNotePrefix": true,
+      "searchAliases": [
+        "current",
+        "currents",
+        "water currents",
+        "water trails",
+        "boat speed",
+        "sail faster",
+        "travel faster"
+      ]
     },
     {
       "id": "v191-f2p-p2w",
