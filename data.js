@@ -963,11 +963,22 @@ window.DEEPFAQS_DATA = {
     {
       "id": "fish-fishing-11",
       "category": "fish-fishing",
-      "question": "What are these shimmers in the water?",
-      "answer": "Shimmers, with or without bubbles, offer a chance of a random rare or epic fish. If you see one, cast into it and you may catch a rare or epic fish.",
+      "question": "What is the sparkle/bubble method of catching fish?",
+      "answer": "While sailing around, you may occasionally spot random shimmers or sparkles in the water, with or without bubbles. Casting directly into one offers a chance to catch a random rare or epic fish, but such a catch is not guaranteed.\n\nNote: Sparkles and bubbles do not appear in Marina.",
       "links": [],
       "published": true,
-      "scope": "general"
+      "scope": "general",
+      "searchAliases": [
+        "shimmer",
+        "shimmers",
+        "sparkle",
+        "sparkles",
+        "bubble",
+        "bubbles",
+        "sparkle method",
+        "bubble method",
+        "shimmers in the water"
+      ]
     },
     {
       "id": "fish-fishing-12",
@@ -1495,6 +1506,22 @@ window.DEEPFAQS_DATA = {
       "scope": "general"
     },
     {
+      "id": "v045a-quick-sell",
+      "category": "economy",
+      "question": "Is there a way to quickly sell fish without dragging them individually?",
+      "answer": "Yes! Once you've unlocked nine bag slots, you can use the “Sell All” arrow to sell your catch without having to drag each fish individually.",
+      "links": [],
+      "published": true,
+      "scope": "general",
+      "searchAliases": [
+        "quick sell",
+        "sell all",
+        "sell fish quickly",
+        "sell all arrow",
+        "bulk sell"
+      ]
+    },
+    {
       "id": "economy-3",
       "category": "economy",
       "question": "How do I earn gems?",
@@ -1683,7 +1710,7 @@ window.DEEPFAQS_DATA = {
       "id": "clans-1",
       "category": "clans",
       "question": "What are clans?",
-      "answer": "Clans are player-made groups of up to 15 members. To join a clan, players must first build the Clan HQ on Home Island/Marina.",
+      "answer": "Clans are player-made groups of up to 15 members. To join a clan, players must first build the Clan HQ on Home Island/Marina. Clans can be open or Invite Only; joining an Invite Only clan requires a PIN.",
       "links": [
         {
           "label": "CotD Wiki — Clans",
@@ -1706,7 +1733,7 @@ window.DEEPFAQS_DATA = {
       "id": "clans-3",
       "category": "clans",
       "question": "How can I start a clan?",
-      "answer": "You must be at least level 6 and have built the Clan HQ on Home Island. Creating a clan costs 1,000 coins. The leader can set a description, choose a logo, provide a Discord link, and promote co-leaders to help manage the clan.",
+      "answer": "You must be at least level 6 and have built the Clan HQ on Home Island. Creating a clan costs 1,000 coins. The leader can set a description, choose a logo, provide a Discord link, and promote co-leaders to help manage the clan. The leader and co-leaders can toggle Invite Only mode and view the clan PIN.",
       "links": [],
       "published": true,
       "scope": "general"
@@ -3373,7 +3400,8 @@ window.DEEPFAQS_DATA = {
       "bullets": [
         "Kick or demote clan members.",
         "Ring the bell on Clan Island to call clan members. This sends a message to all clan members: “Meeting on clan island.”",
-        "Edit the clan description sections."
+        "Edit the clan description sections.",
+        "Toggle Invite Only mode and view the clan PIN."
       ]
     },
     {
@@ -3964,7 +3992,7 @@ window.DEEPFAQS_DATA = {
       "id": "v158-01",
       "category": "clans",
       "question": "How do I join a clan?",
-      "answer": "Build the Clan HQ, then open Clan Search from the in-game phone. Browse clans with vacancies or search by name. Read each clan’s description and requirements before joining; some have level requirements or ask members to join their Discord server. You can also look for clan advertisements or advertise yourself on the official CotD Discord.",
+      "answer": "Build the Clan HQ, then open Clan Search from the in-game phone. Browse clans with vacancies or search by name. Read each clan’s description and requirements before joining; some have level requirements or ask members to join their Discord server. You can also look for clan advertisements or advertise yourself on the official CotD Discord. If the clan has Invite Only mode enabled, you must obtain the current PIN from the leader or a co-leader before joining.",
       "links": [
         {
           "label": "CotD Discord — Clan Advertisements",
@@ -3973,6 +4001,24 @@ window.DEEPFAQS_DATA = {
       ],
       "published": true,
       "scope": "general"
+    },
+    {
+      "id": "v045-clan-invite-only",
+      "category": "clans",
+      "question": "What is the Invite Only mode for clans?",
+      "answer": "Clans can be kept open or closed using the “Invite Only” setting. This setting is turned off by default and can be toggled on or off by the clan leader or any co-leader. When Invite Only mode is enabled, a PIN is assigned to the clan. Only the leader and co-leaders can view the PIN. Players must enter the correct PIN to join the clan. The PIN changes every time the Invite Only setting is toggled on or off.",
+      "links": [],
+      "published": true,
+      "scope": "general",
+      "searchAliases": [
+        "clan pin",
+        "invite only",
+        "closed clan",
+        "open clan",
+        "clan password",
+        "join clan",
+        "clan invite"
+      ]
     },
     {
       "id": "v158-02",
@@ -5464,6 +5510,7 @@ window.DEEPFAQS_DATA = {
       "v140-aquarium-collect",
       "buildings-19",
       "economy-2",
+      "v045a-quick-sell",
       "v139-fish-price",
       "v139-trader",
       "v139-greenbox",
@@ -5569,6 +5616,7 @@ window.DEEPFAQS_DATA = {
       "clans-2",
       "clans-4",
       "v158-01",
+      "v045-clan-invite-only",
       "v156-01",
       "new-0133-01",
       "clans-3",
