@@ -5,11 +5,11 @@ let resourceOffset=0; // Always begin with the first community resources.
 
 function esc(s){return s.replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]))}
 function faqHTML(f){
- const paragraph=p=>`<p>${f.boldNotePrefix&&p.startsWith("Note: ")?`<strong>Note:</strong> ${esc(p.slice(6))}`:esc(p)}</p>`;
+ const paragraph=(p,i)=>`<p>${f.codeParagraphIndices?.includes(i)?`<code>${esc(p)}</code>`:f.boldParagraphIndices?.includes(i)?`<strong>${esc(p)}</strong>`:f.boldNotePrefix&&p.startsWith("Note: ")?`<strong>Note:</strong> ${esc(p.slice(6))}`:esc(p)}</p>`;
  const table=f.table?`<table class="faq-data-table"><thead><tr>${f.table.headers.map(h=>`<th>${esc(String(h))}</th>`).join("")}</tr></thead><tbody>${f.table.rows.map(row=>`<tr>${row.map(cell=>`<td>${esc(String(cell))}</td>`).join("")}</tr>`).join("")}</tbody></table>`:"";
- const bullets=f.bullets?`<ul class="faq-bullets">${f.bullets.map(b=>{const split=f.boldBulletPrefixes?b.indexOf(": "):-1;return `<li>${split>=0?`<strong>${esc(b.slice(0,split))}:</strong> ${esc(b.slice(split+2))}`:esc(b)}</li>`}).join("")}</ul>`:"";
+ const bullets=f.bullets?`<ul class="faq-bullets">${f.bullets.map((b,i)=>{const link=f.bulletLinks?.find(l=>l.index===i); if(link&&b.includes(link.text)){const at=b.indexOf(link.text);return `<li>${esc(b.slice(0,at))}<a href="${esc(link.url)}" target="_blank" rel="noopener">${esc(link.text)}</a>${esc(b.slice(at+link.text.length))}</li>`;} const split=f.boldBulletPrefixes?b.indexOf(": "):-1;return `<li>${split>=0?`<strong>${esc(b.slice(0,split))}:</strong> ${esc(b.slice(split+2))}`:esc(b)}</li>`}).join("")}</ul>`:"";
  const links=(f.links||[]).map(l=>`<span class="faq-link-item">See the <a class="faq-link" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></span>`).join("");
- return `<div class="faq" id="faq-${esc(f.id)}"><b>${esc(f.question)}</b>${f.answer?`${f.paragraphs?(f.bulletsAfterFirstParagraph?f.paragraphs.map((p,i)=>`${paragraph(p)}${i===(f.bulletsAfterParagraphIndex??0)?bullets:""}`).join(""):f.paragraphs.map(paragraph).join("")):`<p>${esc(f.answer)}</p>`}${f.bulletsAfterFirstParagraph?"":bullets}${table}${links?`<div class="faq-links">${links}</div>`:""}`:`<span class="pending">${esc(catMap[f.category]?.name||"FAQ")} • Answer coming soon</span>`}</div>`
+ return `<div class="faq" id="faq-${esc(f.id)}"><b>${esc(f.question)}</b>${f.answer?`${f.paragraphs?(f.bulletsAfterFirstParagraph?f.paragraphs.map((p,i)=>`${paragraph(p,i)}${i===(f.bulletsAfterParagraphIndex??0)?bullets:""}`).join(""):f.paragraphs.map(paragraph).join("")):`<p>${esc(f.answer)}</p>`}${f.bulletsAfterFirstParagraph?"":bullets}${table}${links?`<div class="faq-links">${links}</div>`:""}`:`<span class="pending">${esc(catMap[f.category]?.name||"FAQ")} • Answer coming soon</span>`}</div>`
 }
 
 // Search-only accordion: category pages continue using their existing full answers.
@@ -219,6 +219,17 @@ function search(rawQuery){
    const ranks=new Map(sonarPriority.map((id,i)=>[id,i]));
    scored.splice(0,scored.length,...scored.filter(x=>ranks.has(x.f.id))
      .sort((a,b)=>ranks.get(a.f.id)-ranks.get(b.f.id)));
+ }
+ // Motor/engine aliases: keep the three approved FAQs first, then normal matches.
+ if(/^(?:motors?|engines?)$/i.test(raw)){
+   const ids=["v048-motor-speed","getting-started-9","v048-other-speed"];
+   ids.slice().reverse().forEach(id=>{
+     const i=scored.findIndex(x=>x.f.id===id);
+     if(i>=0)scored.unshift(scored.splice(i,1)[0]);
+     else {const f=D.faqs.find(f=>f.id===id&&f.published!==false&&f.answer);if(f)scored.unshift({f,score:9999,index:D.faqs.indexOf(f)});}
+   });
+ } else if(/^(?:single|double)\s+(?:motor|engine)s?$|^motor\s+speed$/i.test(raw)){
+   const i=scored.findIndex(x=>x.f.id==="v048-motor-speed");if(i>0)scored.unshift(scored.splice(i,1)[0]);
  }
  // Trash Museum: preserve the leading result and move the income FAQ to second.
  if(/^trash\s+museum$/i.test(raw)){

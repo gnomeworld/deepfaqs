@@ -5208,6 +5208,121 @@ window.DEEPFAQS_DATA = {
       "links": [],
       "published": true,
       "scope": "general"
+    },
+    {
+      "id": "v048-colored-names",
+      "category": "help",
+      "question": "How do some players get colored names in the game?",
+      "answer": "You can change the color of your in-game name by using a color tag when entering your name. You can use either a hexadecimal color code or a supported color name.\n\nExamples:\n<color=#00ffff>NAME</color> — Cyan\n<color=blue>NAME</color> — Blue\n\nReplace NAME with your player name and the color code with your preferred color.",
+      "links": [],
+      "published": true,
+      "scope": "general",
+      "searchAliases": [
+        "colored name",
+        "coloured name",
+        "name color",
+        "color code",
+        "hex code",
+        "colored username"
+      ],
+      "paragraphs": [
+        "You can change the color of your in-game name by using a color tag when entering your name. You can use either a hexadecimal color code or a supported color name.",
+        "Examples:",
+        "<color=#00ffff>NAME</color> — Cyan",
+        "<color=blue>NAME</color> — Blue",
+        "Replace NAME with your player name and the color code with your preferred color."
+      ],
+      "codeParagraphIndices": [
+        2,
+        3
+      ],
+      "boldParagraphIndices": [
+        1
+      ]
+    },
+    {
+      "id": "v048-motor-speed",
+      "category": "getting-started",
+      "question": "Do single and double motors increase your boat’s speed?",
+      "answer": "Yes. Both the single and double motors increase your boat’s speed, with the double motor providing a slightly greater speed boost.\n\nHowever, given its higher cost and relatively small improvement in speed over the single motor, upgrading to the double motor is generally not recommended.",
+      "links": [],
+      "published": true,
+      "scope": "general",
+      "searchAliases": [
+        "motor",
+        "motors",
+        "engine",
+        "engines",
+        "single motor",
+        "double motor",
+        "single engine",
+        "double engine",
+        "motor speed",
+        "speed boost"
+      ],
+      "paragraphs": [
+        "Yes. Both the single and double motors increase your boat’s speed, with the double motor providing a slightly greater speed boost.",
+        "However, given its higher cost and relatively small improvement in speed over the single motor, upgrading to the double motor is generally not recommended."
+      ]
+    },
+    {
+      "id": "v048-other-speed",
+      "category": "maps",
+      "question": "What else can increase my boat’s speed besides motors?",
+      "answer": "There are two other ways to increase your boat’s speed:\n\nFuel Booster (Speed Booster)\n\nCan be crafted at the Workbench.\n\nCan be obtained as a Clan Totem reward.\n\nCan be purchased at the Rod Shop for 5 gems.\n\nWater currents\n\nSailing along a water current in the direction of its flow increases your boat’s speed.\n\nNote: Water currents do not appear in Marina or on any of the VIP maps.",
+      "links": [],
+      "published": true,
+      "scope": "general",
+      "paragraphs": [
+        "There are two other ways to increase your boat’s speed:",
+        "Fuel Booster (Speed Booster)",
+        "Water currents",
+        "Sailing along a water current in the direction of its flow increases your boat’s speed.",
+        "Note: Water currents do not appear in Marina or on any of the VIP maps."
+      ],
+      "bullets": [
+        "Can be crafted at the Workbench.",
+        "Can be obtained as a Clan Totem reward.",
+        "Can be purchased at the Rod Shop for 5 gems."
+      ],
+      "bulletsAfterFirstParagraph": true,
+      "bulletsAfterParagraphIndex": 1,
+      "boldNotePrefix": true,
+      "boldParagraphIndices": [
+        1,
+        2
+      ],
+      "bulletLinks": [
+        {
+          "index": 0,
+          "text": "crafted at the Workbench",
+          "url": "https://creatures-of-the-deep-app.fandom.com/wiki/Anvil_Ann_Workbench#Fuel_boosters"
+        },
+        {
+          "index": 1,
+          "text": "Clan Totem reward",
+          "url": "https://creatures-of-the-deep-app.fandom.com/wiki/Clans#Totem"
+        },
+        {
+          "index": 2,
+          "text": "purchased at the Rod Shop",
+          "url": "https://creatures-of-the-deep-app.fandom.com/wiki/Home_Island#Consumables"
+        }
+      ],
+      "searchAliases": [
+        "motor",
+        "motors",
+        "engine",
+        "engines",
+        "fuel booster",
+        "fuel boost",
+        "speed booster",
+        "speedbooster",
+        "boat speed",
+        "speed boost",
+        "sail faster",
+        "increase boat speed"
+      ]
     }
   ],
   "resources": [
@@ -5279,6 +5394,7 @@ window.DEEPFAQS_DATA = {
       "getting-started-daily-rewards",
       "npcs-7",
       "getting-started-9",
+      "v048-motor-speed",
       "getting-started-10",
       "getting-started-11",
       "getting-started-18",
@@ -5426,7 +5542,9 @@ window.DEEPFAQS_DATA = {
       "v158-12",
       "v190-cosmos-map",
       "v038-landmark-restoration",
-      "v044-bestiary-gold-rings"
+      "v044-bestiary-gold-rings",
+      "v047-water-currents",
+      "v048-other-speed"
     ],
     "buildings": [
       "buildings-8",
@@ -5738,7 +5856,8 @@ window.DEEPFAQS_DATA = {
       "q82",
       "game-settings-6",
       "v036-vibration",
-      "v041-camera-view"
+      "v041-camera-view",
+      "v048-colored-names"
     ],
     "side-games": [
       "v169-side-games-intro",
